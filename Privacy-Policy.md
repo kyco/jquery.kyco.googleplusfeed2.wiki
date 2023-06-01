@@ -29,4 +29,4 @@ kyco may periodically update this policy. Since we do not store any information 
 of notifying users of changes to this policy. It is the user's responsibility to be aware of this document.
 
 ### Questions
-Any questions about this Privacy Policy should be addressed to [support@kycosoftware.com](mailto:support@kycosoftware.com).
+Any questions about this Privacy Policy should be addressed to [support@kyco.io](mailto:support@kyco.io).
